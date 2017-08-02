@@ -1,3 +1,8 @@
+> Who am I?
+- Lily Lambda
+- llambda *at* juniper.net
+- I do software automation at Juniper Networks.
+
 > Why use a CI system?
 - To give automatic feedback on code health and quality, as close to the introduction of the bug as possible.
 - To enforce a clear model of sharing between environments and projects, via reproducible artifacts.
