@@ -1,4 +1,5 @@
-# Women Who Code, August 2, 2017
+# Talk Outline 
+Women Who Code, August 2, 2017
 
 ## Who am I?
 - Lily Lambda
