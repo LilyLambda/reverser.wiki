@@ -1,3 +1,6 @@
+# Docker for Painless & Reliable Continuous Integration
+Women Who Code, August 2, 2017
+
 ## Who am I?
 - Lily Lambda
 - llambda *at* juniper.net
