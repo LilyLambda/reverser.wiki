@@ -49,7 +49,7 @@ Women Who Code, August 2, 2017
 ## What are the goals of the build?
 - Compile code
 - Build the dev container
-- Run the tests inside the dev container. WHY? Because Isolation!
+- Run the tests inside the dev container. WHY? Because Isolation & Reproducibility!
 - Move the binary into an empty container and call that prod.
 - Save test & coverage artifacts
 - Notify result on slack
